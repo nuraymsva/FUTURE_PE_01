@@ -1,6 +1,6 @@
 # Client Brief: Orxideya Beauty Studio
 
-*Real client. Only public business information is used in this repository.*
+*Real business. Only publicly available business information is used.*
 
 ## Business Overview
 - **Business name:** Orxideya Beauty Studio
