@@ -73,3 +73,19 @@ headline as context to avoid repetition.
 **Lesson:** strict constraints improve accuracy but can reduce persuasion.
 A prompt also needs a positive instruction (what to include), not only
 prohibitions (what to avoid).
+
+## Services Page v3 Evaluation (ChatGPT): Final Version
+**Improvements over v2:**
+- Each description now includes a concrete customer benefit
+- "Ideal for" lines name different situations
+- "Special occasions" no longer repeated
+- Closing headline no longer starts with "Your Next"
+
+**Remaining issues:**
+- Some "Ideal for" lines became too narrow (e.g. "before starting a new job")
+- Facial Care benefit is still weak because skin-result claims were banned
+- Closing headline is still close to the homepage headline
+
+**Decision:** v3 accepted as the final Services version. Further
+iterations gave diminishing returns, so the remaining issues are noted
+as areas for manual editing in a real client project.
