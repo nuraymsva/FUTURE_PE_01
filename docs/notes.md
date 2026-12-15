@@ -73,3 +73,24 @@ handled by a short human edit, as in a real client project.
 **Lesson:** a prompt example can become the output; and when the brief lacks
 detail (here, the school), the model cannot invent benefits, so the missing
 information must be collected from the client.
+
+## CTA v1 Evaluation (ChatGPT): Final Prompt Version
+**What worked:**
+- Honest urgency based only on the real rule that appointments are required
+  in advance (no "limited spots" or invented offers)
+- Trust section used only confirmed facts
+- No gown mention, no medical claims, no superlatives
+- Each CTA has a different headline and button text
+- Included pre-filled WhatsApp messages and A/B alternatives as requested
+
+**Issues found:**
+- Opening hours written as "10:00 AM-6:00 PM", inconsistent with other pages
+- British spelling ("Enquire") despite the American spelling rule
+- Cliché headline ("We're Here to Hear from You")
+- Repeated content between the Bridal CTA and the Trust section
+- Booking and Location WhatsApp messages are too similar; one is awkward
+  ("at your Baku location")
+- "Get Directions" needs a map link that is not available in the brief
+
+**Decision:** v1 accepted as the final CTA prompt. Issues were fixed in a
+human-edited final version.
