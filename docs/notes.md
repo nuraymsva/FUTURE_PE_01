@@ -34,3 +34,24 @@ generic phrases, stricter length rules, and sensory/specific language.
 
 **Lessons for the next prompts:** forbid location claims that are not in
 the brief, limit repeated words, and ask for benefits rather than features.
+
+## Services Page v1 Evaluation (ChatGPT)
+**What worked:**
+- Followed the requested structure (description, "Ideal for", button)
+- No invented prices, durations, or brand names
+- Word "professional" was avoided
+
+**Issues found:**
+- "Covering grey hair" is a service claim not in the brief
+- Generic phrases remained ("the care they deserve", "look your best",
+  "busy schedule")
+- Services follow the same pattern and feel repetitive
+- Makeup does not separate everyday, evening/party, and bridal looks
+- Button wording is inconsistent ("Explore" vs "Book")
+- No local reference to Baku (the constraint was missing from this prompt)
+- Closing headline repeats the homepage v1 headline
+
+**Changes planned for v2:** restrict claims to the brief, extend the banned
+phrases list, require different sentence openings per service, split the
+makeup types, force "Book" buttons, add Baku, and pass the homepage closing
+headline as context to avoid repetition.
