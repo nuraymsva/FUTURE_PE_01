@@ -1,2 +1,20 @@
-# FUTURE_PE_01
-AI-Powered Website Copy Generator for Local Businesses – Prompt Engineering Internship Task 1.
+# FUTURE_PE_01: AI Website Copy Generator for Local Businesses
+
+**Internship:** Future Interns, Prompt Engineering Track
+**Task:** 1
+
+## Overview
+This project uses structured prompt engineering to generate conversion-focused,
+website-ready copy (Homepage, Services, and CTA sections) for local businesses.
+
+## Tools Used
+- Claude / ChatGPT / Gemini (copy generation)
+- GitHub (documentation and delivery)
+
+## Repository Structure
+- `prompts/`: the prompts used and the logic behind them
+- `outputs/`: the generated website copy
+- `docs/`: notes and the refinement process
+
+## Approach
+(To be completed at the end of the project)
