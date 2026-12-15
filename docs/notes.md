@@ -45,6 +45,29 @@ fix the spelling variant.
 - Brow/lash, manicure/pedicure, and ombre/balayage were split into separate
   items
 
+## Services Page v1 Evaluation (ChatGPT): Final Prompt Version
+**What worked:**
+- Used the exact fallback line for services without confirmed details
+- Used only confirmed facts (bridal details, nail types, laser areas)
+- No invented facts, no gown mention, no medical or result claims
+- Opening hours, address, and booking channels written correctly
+- No prompt examples were copied into the output (lesson from homepage v2)
+
+**Issues found:**
+- Keratin & Botox placed under Beauty Care instead of Makeup & Hair
+  (inconsistent with the brief and the homepage)
+- "Home to the school" implies the school is inside the salon (not confirmed)
+- Several "Good for" lines only repeat the service name
+- "Contact our team" repeated many times
+- Hair Coloring describes ombre and balayage but lists nothing under
+  "What's included"
+- Instagram link contained a ChatGPT tracking parameter (utm_source)
+- Clichés such as "our team is ready to assist"
+
+**Decision:** v1 accepted as the final Services prompt. The remaining
+weaknesses come mainly from missing client information (keratin, lamination,
+school), so the real fix is collecting those details from the client. The
+other points were handled with a human edit.
 **Decision:** v2 accepted as the final homepage prompt. Remaining points are
 handled by a short human edit, as in a real client project.
 **Lesson:** a prompt example can become the output; and when the brief lacks
