@@ -55,3 +55,21 @@ the brief, limit repeated words, and ask for benefits rather than features.
 phrases list, require different sentence openings per service, split the
 makeup types, force "Book" buttons, add Baku, and pass the homepage closing
 headline as context to avoid repetition.
+
+## Services Page v2 Evaluation (ChatGPT)
+**Improvements over v1:**
+- Removed the invented "covering grey hair" claim
+- Banned generic phrases no longer appear
+- Makeup split into everyday, evening/party, and bridal
+- All buttons start with "Book"; Baku mentioned once
+- Service descriptions open with different words
+
+**Remaining issues:**
+- Over-correction: stricter rules made some descriptions bland
+  (e.g. "Facial care is a dedicated part of your salon visit" states no benefit)
+- "Ideal for" lines repeat "special occasions" too often
+- Closing headline is still too close to the homepage headline
+
+**Lesson:** strict constraints improve accuracy but can reduce persuasion.
+A prompt also needs a positive instruction (what to include), not only
+prohibitions (what to avoid).
