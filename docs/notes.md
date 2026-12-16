@@ -94,3 +94,24 @@ information must be collected from the client.
 
 **Decision:** v1 accepted as the final CTA prompt. Issues were fixed in a
 human-edited final version.
+
+## Tone Adaptation Evaluation (ChatGPT)
+One template was used for three fictional businesses (cafe, clinic, agency).
+Only the business brief and the tone profile changed.
+
+**What worked:**
+- Tone differs clearly: warm and conversational for the cafe, calm and
+  factual for the clinic, short and direct for the agency
+- No invented facts, prices, offers, or medical claims
+- Opening hours matched the briefs
+
+**Issues found:**
+- The agency copy used clichés ("stand out", "effective", "grow your online
+  presence") and result-style wording, despite the "no buzzwords" instruction
+- The clinic sub-headline listed services instead of a benefit, and
+  "professional assessment" could imply a diagnosis
+- The cafe copy repeated "welcoming" and used filler ("sweet moments")
+- The tone note is the model's own judgement and is not proof of the tone
+
+**Decision:** accepted as a demonstration of the template. The agency tone
+would need a stricter banned-phrases list in a real project.
