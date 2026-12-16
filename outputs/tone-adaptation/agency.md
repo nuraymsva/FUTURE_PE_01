@@ -1,6 +1,11 @@
 # Tone Adaptation Demo: Agency (Illustrative)
-**Prompt used:** prompts/05-tone-adaptation-template.md
+*Fictional business used only to demonstrate tone adaptation. The real client of this project is Orxideya Beauty Studio.*
+
+**Template:** prompts/05-tone-adaptation-template.md
 **Model:** ChatGPT
+**Tone profile:** Professional, confident, and direct.
+
+## Prompt used
 # ROLE
 You are a senior conversion copywriter who adapts website copy to the voice
 of each local business.
@@ -43,3 +48,34 @@ Return the copy in this exact structure, using Markdown headings:
 2. Service description: service name, 2 short sentences, button text
 3. Closing CTA: headline (max 8 words), one supporting sentence, button text
 4. Tone note: one sentence explaining how the copy reflects the tone profile
+
+## Output
+## **1. Hero**
+
+**Headline:** Make Your Business Stand Out Online
+
+**Sub-headline:** We help small businesses in Baku build a stronger online presence through effective digital marketing and clear communication.
+
+**Primary button:** Book a Free Call
+
+**Secondary button:** Explore Services
+
+## **2. Service Description**
+
+**Service Name: Social Media Management**
+
+Keep your business active and visible on social media. We manage your content and social media presence so you can focus on running your business.
+
+**Button:** View Service
+
+## **3. Closing CTA**
+
+**Headline:** Let's Grow Your Online Presence
+
+**Supporting sentence:** Tell us about your business and let's discuss how digital marketing can support your goals.
+
+**Button:** Book Your Call
+
+## **4. Tone Note**
+
+The copy uses short, direct sentences and focuses on practical business benefits without exaggerated promises, unnecessary buzzwords, or invented results.
